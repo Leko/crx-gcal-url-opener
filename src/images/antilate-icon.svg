@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>App Icon</title>
+  <defs>
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F222A"/>
+      <stop offset="1" stop-color="#15181D"/>
+    </linearGradient>
+    <linearGradient id="ringGradient" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0"   stop-color="#F2F3F5"/>
+      <stop offset="0.5" stop-color="#DCDDE0"/>
+      <stop offset="1"   stop-color="#B5B7BC"/>
+    </linearGradient>
+    <clipPath id="squircleClip">
+      <rect x="100" y="100" width="824" height="824" rx="185.4" ry="185.4"/>
+    </clipPath>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185.4" ry="185.4" fill="url(#bgGradient)"/>
+  <g clip-path="url(#squircleClip)">
+    <path d="M 576.74 151.77 A 366 366 0 1 1 378.01 171.40"
+          fill="none" stroke="url(#ringGradient)" stroke-width="40" stroke-linecap="round"/>
+    <path d="M 319 542 L 471 698 L 729 427"
+          fill="none" stroke="#2DD4BF" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="512.00" cy="146.00" r="27" fill="#E8E9EB"/>
+    <circle cx="440.35" cy="153.08" r="27" fill="#2DD4BF"/>
+  </g>
+</svg>

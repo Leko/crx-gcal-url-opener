@@ -1,0 +1,90 @@
+{
+  "author": {
+    "message": "Leko"
+  },
+  "appName": {
+    "message": "gcal-url-opener"
+  },
+  "refresh": {
+    "message": "更新"
+  },
+  "signOut": {
+    "message": "サインアウト"
+  },
+  "eventStartsIn": {
+    "message": "$title$（$startsIn$）",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "startsIn": {
+        "content": "$2"
+      }
+    }
+  },
+  "meetingsOnToday": {
+    "message": "今日の会議"
+  },
+  "upcomingMeetings": {
+    "message": "今後の会議"
+  },
+  "pastMeetings": {
+    "message": "終了した会議"
+  },
+  "noMoreUpcomingMeetings": {
+    "message": "今後の会議はありません。"
+  },
+  "unAuthorized": {
+    "message": "Google にログインしていません。カレンダーを連携したい Google アカウントでログインしてください。"
+  },
+  "privacyPolicy": {
+    "message": "プライバシーポリシー"
+  },
+  "inNMinutes": {
+    "message": "$1分後",
+    "placeholders": {
+      "duration": {
+        "content": "$1"
+      }
+    }
+  },
+  "inNHours": {
+    "message": "$1時間後",
+    "placeholders": {
+      "duration": {
+        "content": "$1"
+      }
+    }
+  },
+  "inNDays": {
+    "message": "$1日後",
+    "placeholders": {
+      "duration": {
+        "content": "$1"
+      }
+    }
+  },
+  "version": {
+    "message": "v$1",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "antilateBannerTitle": {
+    "message": "Antilate の提供を開始しました"
+  },
+  "antilateBannerBody": {
+    "message": "新機能の開発は、デスクトップアプリ「Antilate」に移りました。拡張は引き続き使えます。"
+  },
+  "antilateBannerReliability": {
+    "message": "Antilate はより安定して動きます（認証切れや、タブが何重にも開く問題がありません）。"
+  },
+  "antilateBannerCta": {
+    "message": "詳しく見る"
+  },
+  "antilateBannerDismiss": {
+    "message": "閉じる"
+  }
+}

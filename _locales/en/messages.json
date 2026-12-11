@@ -33,5 +33,14 @@
   "version": {
     "message": "v$1",
     "placeholders": { "version": { "content": "$1" } }
-  }
+  },
+  "antilateBannerTitle": { "message": "Antilate is now available" },
+  "antilateBannerBody": {
+    "message": "New features are now built in Antilate, a desktop app. This extension keeps working."
+  },
+  "antilateBannerReliability": {
+    "message": "Antilate is more reliable: no expired sign-ins, and no meeting tabs opening more than once."
+  },
+  "antilateBannerCta": { "message": "Learn more" },
+  "antilateBannerDismiss": { "message": "Dismiss" }
 }
