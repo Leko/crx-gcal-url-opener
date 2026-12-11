@@ -6,6 +6,7 @@ import { AppBar } from "./components/AppBar";
 import { Timeline } from "@mui/lab";
 import { Footer } from "./components/Footer";
 import { UnauthorizedAlert } from "./components/UnauthorizedAlert";
+import { AntilateBanner } from "./components/AntilateBanner";
 import { EventTimelineItem } from "./components/EventTimelineItem";
 import { useAuth } from "./hooks/useAuth";
 import { useEvents } from "./hooks/useEvents";
@@ -46,6 +47,7 @@ function App() {
       />
       {isAuthenticated ? (
         <Box my={2} mt={8}>
+          <AntilateBanner />
           <Timeline sx={{ padding: 0 }}>
             {todaysOrUpcomingEvents.map((event) => (
               <EventTimelineItem
@@ -58,6 +60,7 @@ function App() {
         </Box>
       ) : (
         <Box my={2} pt={8}>
+          <AntilateBanner />
           <UnauthorizedAlert onSignIn={signIn} />
         </Box>
       )}

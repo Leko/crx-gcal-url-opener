@@ -59,3 +59,15 @@ function loadOpenedFlags(): Promise<Set<string>> {
     .get([KEY_OPENED])
     .then(({ [KEY_OPENED]: value }) => new Set(JSON.parse(value ?? "[]")));
 }
+
+const KEY_ANTILATE_BANNER_DISMISSED = "antilate_banner_dismissed";
+
+export function isAntilateBannerDismissed(): Promise<boolean> {
+  return chrome.storage.local
+    .get([KEY_ANTILATE_BANNER_DISMISSED])
+    .then(({ [KEY_ANTILATE_BANNER_DISMISSED]: value }) => value === true);
+}
+
+export async function dismissAntilateBanner(): Promise<void> {
+  await chrome.storage.local.set({ [KEY_ANTILATE_BANNER_DISMISSED]: true });
+}
